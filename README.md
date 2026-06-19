@@ -1,4 +1,4 @@
-# 🕸️ Grafo de Grupos Econômicos — CNPJ / QSA
+# 🕸️ QSA Graph — Identificação de Grupos Econômicos (CNPJ / QSA)
 
 Identificação de **grupos societários e redes de relacionamento** a partir da base aberta de
 CNPJ/QSA da Receita Federal, com foco em **risco de crédito**: distinguir grupos econômicos
