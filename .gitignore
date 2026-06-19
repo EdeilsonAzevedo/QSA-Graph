@@ -1,0 +1,27 @@
+# Ambiente
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dados completos da Receita Federal (grandes — baixar localmente, ver docs/01)
+dados/socios.csv
+dados/empresas.csv
+dados/estabelecimentos.csv
+dados_brutos/
+*.zip
+
+# Cache do grafo / artefatos pesados gerados pelo pipeline
+grafo_cache/
+*.npz
+*.pkl
+results.pkl
+
+# Mantém no Git: tabelas auxiliares pequenas + amostras + configs
+!dados/*_amostra.csv
+!dados/cnaes.csv
+!dados/municipios.csv
+!dados/naturezas.csv
+!dados/paises.csv
+!dados/qualificacoes.csv
+!dados/*.json

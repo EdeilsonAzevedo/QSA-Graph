@@ -1,0 +1,10 @@
+{
+  "propriedade": 1.0,
+  "titular": 1.0,
+  "socio_pj": 1.0,
+  "socio_sem_capital": 0.5,
+  "representante_legal": 0.4,
+  "administracao": 0.3,
+  "juridico_processual": 0.2,
+  "ruido": 0.0
+}

@@ -1,0 +1,16 @@
+# Análise e grafo
+pandas
+numpy
+networkx
+scipy
+scikit-learn
+pygenstability        # detecção de comunidades por Markov Stability
+
+# Visualização
+matplotlib
+jupyter
+
+# Dashboard
+dash
+dash-cytoscape
+plotly
